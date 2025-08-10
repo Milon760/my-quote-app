@@ -1,0 +1,603 @@
+[
+  {
+    "id": 1,
+    "en": "Never give up, because great things take time.",
+    "bn": "হাল ছেড়ো না, কারণ মহান জিনিসগুলো সময় নেয়।",
+    "author": "Unknown"
+  },
+  {
+    "id": 2,
+    "en": "Hard work beats talent when talent doesn't work hard.",
+    "bn": "যখন প্রতিভা পরিশ্রম করে না, তখন কঠোর পরিশ্রম প্রতিভাকে হারায়।",
+    "author": "Unknown"
+  },
+  {
+    "id": 3,
+    "en": "Your time is limited, so don't waste it living someone else's life.",
+    "bn": "তোমার সময় সীমিত, তাই অন্যের জীবন বাঁচতে গিয়ে তা নষ্ট করো না।",
+    "author": "Steve Jobs"
+  },
+  {
+    "id": 4,
+    "en": "Success is not the key to happiness. Happiness is the key to success.",
+    "bn": "সফলতা সুখের চাবি নয়, সুখই সফলতার চাবি।",
+    "author": "Albert Schweitzer"
+  },
+  {
+    "id": 5,
+    "en": "Do what you can, with what you have, where you are.",
+    "bn": "তুমি যা পারো, যা আছে, যেখানে আছো তা দিয়েই কাজ করো।",
+    "author": "Theodore Roosevelt"
+  },
+  {
+    "id": 6,
+    "en": "Dream big and dare to fail.",
+    "bn": "বড় স্বপ্ন দেখো এবং ব্যর্থ হতে সাহসী হও।",
+    "author": "Norman Vaughan"
+  },
+  {
+    "id": 7,
+    "en": "The best way to get started is to quit talking and begin doing.",
+    "bn": "শুরু করার সেরা উপায় হলো কথা বলা বন্ধ করে কাজ শুরু করা।",
+    "author": "Walt Disney"
+  },
+  {
+    "id": 8,
+    "en": "Don't let yesterday take up too much of today.",
+    "bn": "গতকাল যেন আজকের খুব বেশি সময় নিয়ে না নেয়।",
+    "author": "Will Rogers"
+  },
+  {
+    "id": 9,
+    "en": "It always seems impossible until it's done.",
+    "bn": "এটা সবসময় অসম্ভব মনে হয় যতক্ষণ না তা সম্পন্ন হয়।",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": 10,
+    "en": "Believe you can and you're halfway there.",
+    "bn": "বিশ্বাস কর তুমি পারবে, তাহলেই তুমি অর্ধেক পথ পেরিয়ে গেছো।",
+    "author": "Theodore Roosevelt"
+  },
+  {
+    "id": 11,
+    "en": "Change your thoughts and you change your world.",
+    "bn": "তোমার চিন্তা পরিবর্তন করো, তোমার বিশ্ব পরিবর্তন হবে।",
+    "author": "Norman Vincent Peale"
+  },
+  {
+    "id": 12,
+    "en": "Don't watch the clock; do what it does. Keep going.",
+    "bn": "ঘড়ির দিকে তাকিও না, যা করে তা করো — চলতেই থাকো।",
+    "author": "Sam Levenson"
+  },
+  {
+    "id": 13,
+    "en": "The purpose of our lives is to be happy.",
+    "bn": "আমাদের জীবনের উদ্দেশ্য হলো সুখী হওয়া।",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": 14,
+    "en": "In the middle of every difficulty lies opportunity.",
+    "bn": "প্রতিটি সমস্যার মাঝেই লুকিয়ে থাকে সুযোগ।",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": 15,
+    "en": "What you get by achieving your goals is not as important as what you become by achieving your goals.",
+    "bn": "তুমি যা অর্জন করো তা এতটা গুরুত্বপূর্ণ নয় যতটা গুরুত্বপূর্ণ তুমি কেমন মানুষ হও অর্জনের মাধ্যমে।",
+    "author": "Zig Ziglar"
+  },
+  {
+    "id": 16,
+    "en": "Happiness is not something ready made. It comes from your own actions.",
+    "bn": "সুখ কোনো প্রস্তুত জিনিস নয়, এটি তোমার নিজের কাজ থেকে আসে।",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": 17,
+    "en": "Believe in yourself and all that you are.",
+    "bn": "নিজের উপর বিশ্বাস রাখো এবং যা তুমি তার সবকিছুর ওপর।",
+    "author": "Christian D. Larson"
+  },
+  {
+    "id": 18,
+    "en": "Keep your face always toward the sunshine—and shadows will fall behind you.",
+    "bn": "সদা তোমার মুখ সূর্যালোকের দিকে রাখো, আর ছায়াগুলো তোমার পেছনে পড়ে যাবে।",
+    "author": "Walt Whitman"
+  },
+  {
+    "id": 19,
+    "en": "Success usually comes to those who are too busy to be looking for it.",
+    "bn": "সফলতা সাধারণত তাদের আসে যারা খুঁজে পাওয়ার জন্য খুব ব্যস্ত থাকে।",
+    "author": "Henry David Thoreau"
+  },
+  {
+    "id": 20,
+    "en": "You are never too old to set another goal or to dream a new dream.",
+    "bn": "নতুন লক্ষ্য স্থির করতে বা নতুন স্বপ্ন দেখতে তুমি কখনোই বয়স্ক নও।",
+    "author": "C.S. Lewis"
+  },
+  {
+    "id": 21,
+    "en": "The only way to do great work is to love what you do.",
+    "bn": "দুর্দান্ত কাজ করার একমাত্র উপায় হলো তুমি যা করো তাকে ভালোবাসা।",
+    "author": "Steve Jobs"
+  },
+  {
+    "id": 22,
+    "en": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "bn": "সফলতা চিরস্থায়ী নয়, ব্যর্থতা মারাত্মক নয়: যা গুরুত্বপূর্ণ তা হলো চালিয়ে যাওয়ার সাহস।",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": 23,
+    "en": "The future belongs to those who believe in the beauty of their dreams.",
+    "bn": "ভবিষ্যত তাদেরই, যারা তাদের স্বপ্নের সৌন্দর্যে বিশ্বাস করে।",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": 24,
+    "en": "I can't change the direction of the wind, but I can adjust my sails to always reach my destination.",
+    "bn": "আমি বাতাসের দিক পরিবর্তন করতে পারি না, কিন্তু আমি আমার পাল সামঞ্জস্য করতে পারি যাতে গন্তব্যে পৌঁছাই।",
+    "author": "Jimmy Dean"
+  },
+  {
+    "id": 25,
+    "en": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+    "bn": "আমাদের পেছনে যা আছে এবং সামনে যা আছে তা ক্ষুদ্র বিষয়, যেটা গুরুত্বপূর্ণ তা হলো আমাদের মধ্যে যা আছে।",
+    "author": "Ralph Waldo Emerson"
+  },
+  {
+    "id": 26,
+    "en": "It does not matter how slowly you go as long as you do not stop.",
+    "bn": "তুমি যত ধীরে যাও তা গুরুত্বপূর্ণ নয়, যতক্ষণ না তুমি থেমে যাও।",
+    "author": "Confucius"
+  },
+  {
+    "id": 27,
+    "en": "The best way out is always through.",
+    "bn": "সবচেয়ে ভাল উপায় সবসময় মধ্য দিয়ে যাওয়াই।",
+    "author": "Robert Frost"
+  },
+  {
+    "id": 28,
+    "en": "Start where you are. Use what you have. Do what you can.",
+    "bn": "যেখানেই আছো শুরু করো। যা আছে তা ব্যবহার করো। যা পারো তা করো।",
+    "author": "Arthur Ashe"
+  },
+  {
+    "id": 29,
+    "en": "If you want to lift yourself up, lift up someone else.",
+    "bn": "নিজেকে উন্নত করতে চাইলে অন্য কাউকে উন্নত করো।",
+    "author": "Booker T. Washington"
+  },
+  {
+    "id": 30,
+    "en": "Success is getting what you want. Happiness is wanting what you get.",
+    "bn": "সফলতা হলো যা চাও তা পাওয়া। সুখ হলো যা পাও তা চাওয়া।",
+    "author": "Dale Carnegie"
+  },
+  {
+    "id": 31,
+    "en": "Be kind whenever possible. It is always possible.",
+    "bn": "সম্ভব হলে সদয় হও। এটা সবসময় সম্ভব।",
+    "author": "Dalai Lama"
+  },
+  {
+    "id": 32,
+    "en": "The harder the battle, the sweeter the victory.",
+    "bn": "যতো কঠিন লড়াই, ততো মিষ্টি বিজয়।",
+    "author": "Les Brown"
+  },
+  {
+    "id": 33,
+    "en": "Your life does not get better by chance, it gets better by change.",
+    "bn": "তোমার জীবন সুযোগে ভালো হয় না, পরিবর্তনে ভালো হয়।",
+    "author": "Jim Rohn"
+  },
+  {
+    "id": 34,
+    "en": "Don't count the days, make the days count.",
+    "bn": "দিন গুলো গোনা বন্ধ করো, দিনগুলোকে মূল্যবান করে তুলো।",
+    "author": "Muhammad Ali"
+  },
+  {
+    "id": 35,
+    "en": "The secret of getting ahead is getting started.",
+    "bn": "অগ্রসর হওয়ার গোপনীয়তা হলো শুরু করা।",
+    "author": "Mark Twain"
+  },
+  {
+    "id": 36,
+    "en": "It's not whether you get knocked down, it's whether you get up.",
+    "bn": "তুমি পড়লে বা না পড়লে সেটা নয়, তুমি কি উঠে দাঁড়াও সেটা গুরুত্বপূর্ণ।",
+    "author": "Vince Lombardi"
+  },
+  {
+    "id": 37,
+    "en": "Failure will never overtake me if my determination to succeed is strong enough.",
+    "bn": "সফল হওয়ার দৃঢ় সংকল্প যথেষ্ট শক্তিশালী হলে ব্যর্থতা কখনো আমাকে হারাতে পারবে না।",
+    "author": "Og Mandino"
+  },
+  {
+    "id": 38,
+    "en": "It always seems impossible until it's done.",
+    "bn": "এটা সবসময় অসম্ভব মনে হয় যতক্ষণ না এটা শেষ হয়।",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": 39,
+    "en": "Act as if what you do makes a difference. It does.",
+    "bn": "মনে কর যে তুমি যা করো তা প্রভাব ফেলে। সত্যিই ফেলে।",
+    "author": "William James"
+  },
+  {
+    "id": 40,
+    "en": "Success is walking from failure to failure with no loss of enthusiasm.",
+    "bn": "উত্সাহ হারিয়ে না কখনোই ব্যর্থতার মধ্য দিয়েই সফলতার পথে হাঁটো।",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": 41,
+    "en": "The only place where success comes before work is in the dictionary.",
+    "bn": "একমাত্র জায়গা যেখানে সফলতা কাজের আগে আসে সেটা হলো অভিধানে।",
+    "author": "Vidal Sassoon"
+  },
+  {
+    "id": 42,
+    "en": "Try not to become a man of success, but rather try to become a man of value.",
+    "bn": "সফল মানুষ হওয়ার চেষ্টা করো না, বরং মূল্যবান মানুষ হওয়ার চেষ্টা করো।",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": 43,
+    "en": "If you want to achieve greatness, stop asking for permission.",
+    "bn": "যদি তুমি মহানতা অর্জন করতে চাও, তাহলে অনুমতি চাইতে বন্ধ করো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 44,
+    "en": "The harder you work for something, the greater you’ll feel when you achieve it.",
+    "bn": "কোনো কিছুর জন্য যত কঠোর পরিশ্রম করবে, অর্জনের পর তত আনন্দিত লাগবে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 45,
+    "en": "Great things never come from comfort zones.",
+    "bn": "দারুণ জিনিস কখনোই সান্ত্বনার জায়গা থেকে আসে না।",
+    "author": "Unknown"
+  },
+  {
+    "id": 46,
+    "en": "Don't watch the clock; do what it does. Keep going.",
+    "bn": "ঘড়ির দিকে তাকিও না, যা করে তা করো — চলতেই থাকো।",
+    "author": "Sam Levenson"
+  },
+  {
+    "id": 47,
+    "en": "Success doesn't come to you, you go to it.",
+    "bn": "সফলতা তোমার কাছে আসে না, তুমি সফলতার দিকে যাও।",
+    "author": "Marva Collins"
+  },
+  {
+    "id": 48,
+    "en": "Little things make big days.",
+    "bn": "ছোট ছোট জিনিস বড় দিন গড়তে সাহায্য করে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 49,
+    "en": "Don’t stop when you’re tired. Stop when you’re done.",
+    "bn": "তুমি ক্লান্ত হলে থেমে যেও না, কাজ শেষ হলে থেমো।",
+    "author": "Marilyn Monroe"
+  },
+  {
+    "id": 50,
+    "en": "Wake up with determination. Go to bed with satisfaction.",
+    "bn": "সঙ্কল্প নিয়ে জাগো। সন্তুষ্টি নিয়ে ঘুমাও।",
+    "author": "Unknown"
+  },
+  {
+    "id": 51,
+    "en": "Do something today that your future self will thank you for.",
+    "bn": "আজ এমন কিছু করো যা তোমার ভবিষ্যতের তুমি কৃতজ্ঞ থাকবে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 52,
+    "en": "You don’t have to be great to start, but you have to start to be great.",
+    "bn": "বড় হতে শুরু করতে হবে না, কিন্তু বড় হতে হলে শুরু করতে হবে।",
+    "author": "Zig Ziglar"
+  },
+  {
+    "id": 53,
+    "en": "Motivation is what gets you started. Habit is what keeps you going.",
+    "bn": "প্রেরণা তোমাকে শুরু করতে সাহায্য করে। অভ্যাস তোমাকে চালিয়ে রাখে।",
+    "author": "Jim Ryun"
+  },
+  {
+    "id": 54,
+    "en": "Don’t wait for opportunity. Create it.",
+    "bn": "সুযোগের অপেক্ষা করো না। নিজেই তৈরি করো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 55,
+    "en": "If you believe it will work out, you’ll see opportunities.",
+    "bn": "তুমি বিশ্বাস কর যদি তা সফল হবে, তাহলে সুযোগ দেখতে পাবে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 56,
+    "en": "Great things take time. Be patient.",
+    "bn": "দারুণ জিনিস সময় নেয়। ধৈর্য ধরো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 57,
+    "en": "Don’t limit your challenges. Challenge your limits.",
+    "bn": "তোমার চ্যালেঞ্জগুলো সীমাবদ্ধ করো না। তোমার সীমাবদ্ধতাগুলোকে চ্যালেঞ্জ করো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 58,
+    "en": "Work hard in silence, let your success be your noise.",
+    "bn": "নীরবে কঠোর পরিশ্রম করো, তোমার সফলতাই তোমার গর্জন হোক।",
+    "author": "Frank Ocean"
+  },
+  {
+    "id": 59,
+    "en": "The harder you work, the luckier you get.",
+    "bn": "তুমি যত কঠোর পরিশ্রম করবে, তত ভাগ্যবান হবে।",
+    "author": "Gary Player"
+  },
+  {
+    "id": 60,
+    "en": "Success is the sum of small efforts repeated day in and day out.",
+    "bn": "সফলতা হলো ছোট ছোট প্রচেষ্টার সমষ্টি, যা প্রতিদিন বারবার হয়।",
+    "author": "Robert Collier"
+  },
+  {
+    "id": 61,
+    "en": "Don’t be afraid to give up the good to go for the great.",
+    "bn": "ভালো থেকে মহান হওয়ার জন্য ছাড়তে ভয় পেও না।",
+    "author": "John D. Rockefeller"
+  },
+  {
+    "id": 62,
+    "en": "Push yourself, because no one else is going to do it for you.",
+    "bn": "নিজেকে ধাক্কা দাও, কারণ অন্য কেউ তোমার জন্য তা করবে না।",
+    "author": "Unknown"
+  },
+  {
+    "id": 63,
+    "en": "Dream it. Wish it. Do it.",
+    "bn": "স্বপ্ন দেখো। ইচ্ছা করো। কাজ করো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 64,
+    "en": "Little by little, a little becomes a lot.",
+    "bn": "অল্প অল্প করে অনেক হয়ে যায়।",
+    "author": "Unknown"
+  },
+  {
+    "id": 65,
+    "en": "Don’t let what you cannot do interfere with what you can do.",
+    "bn": "তুমি যা করতে পারো তার সঙ্গে যা পারো না তা বাধা হয়ে দাঁড়াক না।",
+    "author": "John Wooden"
+  },
+  {
+    "id": 66,
+    "en": "Success doesn’t just find you. You have to go out and get it.",
+    "bn": "সফলতা তোমাকে খুঁজে পায় না। তোমাকে বেরিয়ে গিয়ে তা পেতে হয়।",
+    "author": "Unknown"
+  },
+  {
+    "id": 67,
+    "en": "Don’t wait for the perfect moment. Take the moment and make it perfect.",
+    "bn": "সর্বোত্তম মুহূর্তের অপেক্ষা করো না। মুহূর্তটাকে নিয়ে তা পারফেক্ট করো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 68,
+    "en": "Believe you deserve it and the universe will serve it.",
+    "bn": "বিশ্বাস কর তুমি তা পাওয়ার যোগ্য, তাহলে ব্রহ্মাণ্ড তা দেবে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 69,
+    "en": "Don’t be pushed around by the fears in your mind. Be led by the dreams in your heart.",
+    "bn": "মনের ভয়ে পিছিয়ে পড়ো না। হৃদয়ের স্বপ্নে এগিয়ে চলো।",
+    "author": "Roy T. Bennett"
+  },
+  {
+    "id": 70,
+    "en": "You don’t find the happy life. You make it.",
+    "bn": "সুখী জীবন তুমি খুঁজে পেও না, তুমি তৈরি করো।",
+    "author": "Camilla Eyring Kimball"
+  },
+  {
+    "id": 71,
+    "en": "The secret to success is to know something nobody else knows.",
+    "bn": "সফলতার গোপন হলো এমন কিছু জানা যা অন্য কেউ জানে না।",
+    "author": "Aristotle Onassis"
+  },
+  {
+    "id": 72,
+    "en": "Sometimes we’re tested not to show our weaknesses, but to discover our strengths.",
+    "bn": "কখনো কখনো পরীক্ষিত হই দুর্বলতা দেখানোর জন্য নয়, শক্তি আবিষ্কারের জন্য।",
+    "author": "Unknown"
+  },
+  {
+    "id": 73,
+    "en": "Don’t stop when you’re tired. Stop when you’re done.",
+    "bn": "তুমি ক্লান্ত হলে থেমে যেও না, কাজ শেষ হলে থেমো।",
+    "author": "Marilyn Monroe"
+  },
+  {
+    "id": 74,
+    "en": "A goal is a dream with a deadline.",
+    "bn": "লক্ষ্য হলো সময়সীমাসহ একটি স্বপ্ন।",
+    "author": "Napoleon Hill"
+  },
+  {
+    "id": 75,
+    "en": "You are capable of amazing things.",
+    "bn": "তুমি অসাধারণ জিনিস করার ক্ষমতা রাখো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 76,
+    "en": "The pain you feel today will be the strength you feel tomorrow.",
+    "bn": "আজ যে ব্যথা অনুভব করো, কাল তা তোমার শক্তি হবে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 77,
+    "en": "Success is liking yourself, liking what you do, and liking how you do it.",
+    "bn": "সফলতা হলো নিজেকে পছন্দ করা, যা করো তা পছন্দ করা, এবং কিভাবে করো তা পছন্দ করা।",
+    "author": "Maya Angelou"
+  },
+  {
+    "id": 78,
+    "en": "Don’t be afraid to fail. Be afraid not to try.",
+    "bn": "ব্যর্থ হতে ভয় পেও না। চেষ্টা না করতে ভয় পেও।",
+    "author": "Michael Jordan"
+  },
+  {
+    "id": 79,
+    "en": "If it doesn’t challenge you, it won’t change you.",
+    "bn": "যদি তা তোমাকে চ্যালেঞ্জ না করে, তবে তা তোমাকে বদলাবে না।",
+    "author": "Fred DeVito"
+  },
+  {
+    "id": 80,
+    "en": "Success is the best revenge for anything.",
+    "bn": "সফলতা হলো সবকিছুর সেরা প্রতিশোধ।",
+    "author": "Ed Sheeran"
+  },
+  {
+    "id": 81,
+    "en": "What you do today can improve all your tomorrows.",
+    "bn": "আজ যা করো তা তোমার আগামী সবকালের জন্য উন্নতি করতে পারে।",
+    "author": "Ralph Marston"
+  },
+  {
+    "id": 82,
+    "en": "Small steps in the right direction can turn out to be the biggest step of your life.",
+    "bn": "সঠিক দিকে ছোট ছোট পদক্ষেপ তোমার জীবনের সবচেয়ে বড় পদক্ষেপ হতে পারে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 83,
+    "en": "Believe in the power of yet.",
+    "bn": "এখনো না হওয়ার শক্তিতে বিশ্বাস রাখো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 84,
+    "en": "Your limitation—it’s only your imagination.",
+    "bn": "তোমার সীমাবদ্ধতা— এটা শুধুই তোমার কল্পনা।",
+    "author": "Unknown"
+  },
+  {
+    "id": 85,
+    "en": "The harder you work for something, the greater you’ll feel when you achieve it.",
+    "bn": "কোনো কিছুর জন্য যত কঠোর পরিশ্রম করবে, অর্জনের পর তত আনন্দিত লাগবে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 86,
+    "en": "Push yourself, because no one else is going to do it for you.",
+    "bn": "নিজেকে ধাক্কা দাও, কারণ অন্য কেউ তোমার জন্য তা করবে না।",
+    "author": "Unknown"
+  },
+  {
+    "id": 87,
+    "en": "Great things never come from comfort zones.",
+    "bn": "দারুণ জিনিস কখনোই সান্ত্বনার জায়গা থেকে আসে না।",
+    "author": "Unknown"
+  },
+  {
+    "id": 88,
+    "en": "Success is not for the lazy.",
+    "bn": "সফলতা অলসদের জন্য নয়।",
+    "author": "Unknown"
+  },
+  {
+    "id": 89,
+    "en": "Don’t wait for opportunity. Create it.",
+    "bn": "সুযোগের অপেক্ষা করো না। নিজেই তৈরি করো।",
+    "author": "Unknown"
+  },
+  {
+    "id": 90,
+    "en": "Your only limit is you.",
+    "bn": "তোমার একমাত্র সীমা হলো তুমি নিজে।",
+    "author": "Unknown"
+  },
+  {
+    "id": 91,
+    "en": "You are stronger than you think.",
+    "bn": "তুমি যতটা ভাবো তার চেয়ে বেশি শক্তিশালী।",
+    "author": "Unknown"
+  },
+  {
+    "id": 92,
+    "en": "Success is no accident. It is hard work, perseverance, learning, studying, sacrifice and most of all, love of what you are doing.",
+    "bn": "সফলতা কোনো দুর্ঘটনা নয়। এটি কঠোর পরিশ্রম, ধৈর্য্য, শেখা, অধ্যয়ন, ত্যাগ এবং সবচেয়ে বড় কথা, তোমার কাজের প্রতি ভালোবাসা।",
+    "author": "Pelé"
+  },
+  {
+    "id": 93,
+    "en": "The best revenge is massive success.",
+    "bn": "সেরা প্রতিশোধ হলো বিশাল সফলতা।",
+    "author": "Frank Sinatra"
+  },
+  {
+    "id": 94,
+    "en": "Don’t limit yourself.",
+    "bn": "নিজেকে সীমাবদ্ধ করো না।",
+    "author": "Unknown"
+  },
+  {
+    "id": 95,
+    "en": "You miss 100% of the shots you don’t take.",
+    "bn": "যে শটগুলো নাও, সেগুলোতে তুমি ১০০% মিস করো।",
+    "author": "Wayne Gretzky"
+  },
+  {
+    "id": 96,
+    "en": "Make each day your masterpiece.",
+    "bn": "প্রতিটি দিনকে তোমার শ্রেষ্ঠ কীর্তি বানাও।",
+    "author": "John Wooden"
+  },
+  {
+    "id": 97,
+    "en": "The future depends on what you do today.",
+    "bn": "ভবিষ্যত নির্ভর করে তুমি আজ কী করো তার ওপর।",
+    "author": "Mahatma Gandhi"
+  },
+  {
+    "id": 98,
+    "en": "You don’t have to be perfect to be amazing.",
+    "bn": "অসাধারণ হতে তোমাকে নিখুঁত হতে হবে না।",
+    "author": "Unknown"
+  },
+  {
+    "id": 99,
+    "en": "The difference between ordinary and extraordinary is that little extra.",
+    "bn": "সাধারণ আর অসাধারণের মধ্যে পার্থক্য হলো সেই সামান্য অতিরিক্তটা।",
+    "author": "Jimmy Johnson"
+  },
+  {
+    "id": 100,
+    "en": "Be so good they can’t ignore you.",
+    "bn": "এত ভালো হও যে তারা তোমাকে উপেক্ষা করতে না পারে।",
+    "author": "Steve Martin"
+  }
+]
+

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Random Quotes Generator </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1> Quotes Generator </h1>
+      <h1 class="footer"> Made with ♥ by Milon </h1>
+    </header>
+
+    <div class="quote-box" id="quoteBox">
+      <p class="quote" id="quoteTextEn"> Loading English quote... </p>
+      <p class="quote" id="quoteTextBn"> Loading Bangla quote... </p>
+      <p class="author" id="quoteAuthor">&mdash; Author </p>
+      <p class="footer" id="quoteCount"></p>
+    </div>
+
+    <div class="controls">
+      <button class="btn small prevBtn"> Prev </button>
+      <button class="btn small nextBtn"> Next </button>
+
+      <div class="number-box">
+        <label for="quoteNumberInput"> Quote Number: </label>
+        <input type="number" id="quoteNumberInput" min="1" />
+        <button id="goBtn" class="btn small"> Go </button>
+      </div>
+
+      <div class="actions">
+        <button class="btn small" id="copyBtn"> Copy </button>
+        <button class="btn small" id="tweetBtn"> Tweet </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
